@@ -1,0 +1,6 @@
+fastapi
+mem0ai
+python-dotenv
+letta-client
+composio-core
+letta
